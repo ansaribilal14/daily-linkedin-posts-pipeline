@@ -1,2 +1,6 @@
 skills/
 node_modules/
+
+# local secrets
+.env
+.env.local
